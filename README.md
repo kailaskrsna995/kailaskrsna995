@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=560&lines=%3E+systems+online;%3E+building+Memularity%3A+one+memory+for+every+AI;%3E+status%3A+airborne" alt="typing banner" />
 
-<img src="https://komarev.com/ghpvc/?username=kailaskrsna995&label=RADAR%20CONTACTS&color=1f6feb&style=flat-square" alt="profile views" />
 
 </div>
 
