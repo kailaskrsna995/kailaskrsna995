@@ -24,6 +24,9 @@ I'm **Krsna**. I build AI products end to end, from the model calls to the datab
 | **[cnvrted](https://cnvrted.com)** | AI sales intelligence. Finds companies showing buying signals, scores them against your ideal customer, and drafts the outreach. Pushes leads to HubSpot, HeyReach and Instantly. Live with users. | Python · FastAPI · Supabase · React · Claude |
 | **Meeting Intelligence Analyzer** | Turns a recorded meeting into speaking time, interruptions, per-person attention from head pose, decisions and action items. Computer vision plus LLM reasoning, CPU only. | Python · OpenCV · DeepFace · LLMs |
 | **Nanomaterial image classification** | Classifies electron-microscope images of nanomaterials into 8 types (20,876 images). Compared AlexNet with EfficientNet-B0: **97.1% validation accuracy** vs 94.2%. Grad-CAM heatmaps show what the model looks at. | Python · PyTorch · EfficientNet · Grad-CAM |
+| **Blipy** | Offline voice dictation for Windows. Press a shortcut, speak, and the text appears in whatever app you're typing in. Runs Whisper locally: no cloud, no account. Searchable history, light and dark themes. | Rust · Tauri · TypeScript · whisper.cpp · SQLite |
+| **EdgeLearn** | Offline study tool for students with poor internet. Reads a PDF textbook, pulls out the concepts, explains them simply with a local LLM, quizzes the student and re-explains what they got wrong. | Python · local LLMs · OCR · knowledge graph |
+| **Enhanced VGG-16 vehicle detection** | An improved VGG-16 that spots vehicles in video frames more accurately than the standard model, compared against a custom CNN, with Grad-CAM heatmaps. | Python · CNNs · Grad-CAM |
 | **Canon 500D, hacked** | Hobby: Magic Lantern on a 2009 DSLR for film-style colour recipes and smarter focus. | C · Magic Lantern · QEMU |
 
 <!-- Add older ML projects here: name, what it did, your part, result. -->
@@ -33,7 +36,7 @@ I'm **Krsna**. I build AI products end to end, from the model calls to the datab
 ### `> AVIONICS`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,ts,react,supabase,vercel&theme=dark" alt="languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=py,rust,fastapi,postgres,ts,react,tauri,supabase,vercel&theme=dark" alt="languages and frameworks" />
   <br/>
   <img src="https://skillicons.dev/icons?i=pytorch,opencv,git,github,linux,bash,vscode&theme=dark" alt="ML and tooling" />
 </p>
